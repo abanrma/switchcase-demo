@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swict Case Buttons</title>
+</head>
+<body>
+    <h2>Food Package Selector</h2>
+    <button onclick="showPackage('P1')">Package 1</button>
+    <button onclick="showPackage('P2')">Package 2</button>
+    <button onclick="showPackage('P3')">Package 3</button>
+    
+    <p id="result"></p>
+
+    <script>
+        function showPackage(pkg) {
+            let message = ""
+            switch (pkg) {
+                case "P1":
+                    message = "Package 1: Burger, Fries, and Coke";
+                    break;
+                case "P2":
+                    message = "Package 2: Hotdog, Rice, and Juice";
+                    break;
+                case "P3":
+                    message = "Package 3: Chicken, Pasta, Iced Tea";
+                    break;
+                default:
+                    message = "Invalid choice";
+            }
+            document.getElementById("result").innerText = message;
+        }
+    </script>
+</body>
+</html>
